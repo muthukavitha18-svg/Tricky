@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Tricky questions</title>
+    <link rel="stylesheet" href="style.css">
+
+</head>
+<body>
+    <div class="page">
+
+  <!-- ═══════════════ TASK 1: REGISTRATION FORM ═══════════════ -->
+  <div class="card">
+    <span class="card-tag">Task 01</span>
+    <h2>Registration</h2>
+    <p class="sub">Real-time field validation with JS</p>
+
+    <!-- Name -->
+    <div class="field">
+      <label for="name">Full Name</label>
+      <input type="text" id="name" placeholder="Your name" autocomplete="off"/>
+      <p class="err-msg" id="name-err">⚠ Name cannot be empty.</p>
+    </div>
+
+    <!-- Email -->
+    <div class="field">
+      <label for="email">Email Address</label>
+      <input type="email" id="email" placeholder="you@example.com" autocomplete="off"/>
+      <p class="err-msg" id="email-err">⚠ Enter a valid email address.</p>
+    </div>
+
+    <!-- Password -->
+    <div class="field">
+      <label for="password">Password</label>
+      <input type="password" id="password" placeholder="Min. 6 characters"/>
+      <p class="err-msg" id="pass-err">⚠ Password must be at least 6 characters.</p>
+    </div>
+
+    <button class="btn-submit" id="submit-btn" disabled>Create Account</button>
+    <p class="success-msg" id="success-msg">✅ Account created successfully!</p>
+  </div>
+
+  <!-- ═══════════════ TASK 2: CHARACTER COUNTER ═══════════════ -->
+  <div class="card">
+    <span class="card-tag purple">Task 02</span>
+    <h2>Message Box</h2>
+    <p class="sub">Real-time character counter (max 200)</p>
+
+    <label for="message">Your Message</label>
+    <textarea id="message" maxlength="200" placeholder="Start typing your message here..."></textarea>
+
+    <div class="progress-bar">
+      <div class="progress-fill" id="progress-fill"></div>
+    </div>
+
+    <div class="counter-bar">
+      <span class="counter-text">200 characters max</span>
+      <span class="counter-num" id="counter-num">0 / 200</span>
+    </div>
+
+    <p class="warn-msg" id="warn-msg">🚫 Character limit reached! You cannot type more.</p>
+  </div>
+
+</div>
+
+
+   <script src="script.js"></script>
+</body>
+</html>
